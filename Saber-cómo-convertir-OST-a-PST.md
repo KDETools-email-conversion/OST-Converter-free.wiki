@@ -7,9 +7,13 @@ Razones comunes por las que los usuarios convierten archivos OST a PST
 En esta sección, enumeraremos algunas razones comunes por las que los usuarios buscan formas de convertir archivos OST a PST:
 
 ● Cuando el usuario elimina accidentalmente elementos del buzón
+
 ● Bloqueo repentino del servidor
+
 ● Los archivos OST se vuelven inaccesibles
+
 ● Si necesitan una copia de seguridad de los elementos de su buzón
+
 
 Dos métodos sobre cómo convertir archivos OST a PST
 
@@ -18,13 +22,21 @@ Encontrará muchas formas de convertir archivos OST a PST en Internet, sin embar
 Método 1: convertir el buzón OST como un archivo PST
 
 ● Inicie sesión en Outlook para convertir archivos OST a PST.
+
 ● Haga doble clic en la opción Archivos y vaya a la pestaña "Abrir y exportar".
+
 ● Presione en la pestaña "Importar y exportar".
+
 ● Vaya a la pestaña "Exportar" y presione la pestaña "Siguiente".
+
 ● Presione la opción "Archivo de datos de Outlook" y vaya a la pestaña "Siguiente".
+
 ● Ahora, elija las carpetas que desea convertir al formato PST.
+
 ● Haga clic en la pestaña "Siguiente".
+
 ● Explore los archivos en la ubicación donde desea guardar los archivos PST.
+
 ● Haga clic en "Aceptar".
 
 **Método 2: Convierta archivos OST a PST utilizando KDETools [Convertidor de OST a PST](http://www.osttopst-converter.com)**
