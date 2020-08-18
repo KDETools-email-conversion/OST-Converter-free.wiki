@@ -1,4 +1,4 @@
-Conocimientos para convertir archivos OST a PST rápidamente
+Sepa cómo convertir archivos OST a PST rápidamente
 
 La mayoría de los usuarios ya saben que Microsoft Outlook almacena el buzón de Exchange en el archivo OST en modo fuera de línea. Si un usuario realiza alguna modificación en un modo fuera de línea, las modificaciones se guardan y actualizan cuando se restablece la conectividad a Internet. En este blog, discutiremos dos métodos sobre cómo convertir archivos OST a PST. Seleccione un método que le parezca adecuado; sin embargo, le sugerimos que elija un método seguro y confiable, es decir, utilice una herramienta de terceros.
 
